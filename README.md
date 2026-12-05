@@ -18,6 +18,11 @@ Buka https://ruthlessjoey.github.io/odetta-safety/ melalui Safari atau Chrome, l
 
 Aplikasi hanya membuka aplikasi telepon atau pesan setelah tombol diketuk. Aplikasi tidak mengirim ambulans, menelepon otomatis, mengirim SMS/WhatsApp di latar belakang, membagikan GPS, atau memberi tahu kontak secara otomatis. Dalam keadaan medis darurat, segera hubungi 119 dan jangan menunda pertolongan untuk menggunakan aplikasi.
 
+## Akses kontak darurat saat terkunci
+- Nomor layanan darurat dan kontak yang ditandai sebagai kontak darurat dapat diakses tanpa membuka catatan pribadi.
+- Nama, hubungan, dan nomor kontak darurat disimpan terpisah tanpa enkripsi agar tersedia saat terkunci. Siapa pun yang dapat mengakses penyimpanan browser mungkin dapat melihatnya.
+- Catatan kejadian, check-in, dan rencana keselamatan tetap terenkripsi. Ini bukan sinkronisasi antarperangkat.
+
 ## Privasi dan keamanan
 Catatan dienkripsi secara lokal di IndexedDB menggunakan PBKDF2-SHA-256 (310.000 iterasi) dan AES-256-GCM. Tidak ada API aplikasi, analitik, atau skrip pihak ketiga. Simpan cadangan terenkripsi secara berkala. Jangan unggah catatan nyata, file cadangan, atau kata sandi ke repositori.
 
