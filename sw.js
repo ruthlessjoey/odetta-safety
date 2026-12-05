@@ -1,5 +1,5 @@
 "use strict";
-const CACHE="odetta-safety-shell-v2.4";
+const CACHE="odetta-safety-shell-v2.5";
 const ASSETS=["./","./index.html","./styles.css","./crypto.js","./db.js","./app.js","./manifest.json","./icon.svg"];
 self.addEventListener("install",event=>{
   event.waitUntil((async()=>{
